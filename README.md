@@ -5,7 +5,7 @@ run as Kubernetes workloads, the tooling that connects to them from inside the c
 database client a person installs on a host, on both Nix and Arch-family systems.
 
 The repository owns no renderer. The cluster module projects catalogue knowledge into
-[nixk3s](https://github.com/corbet-nix/nixk3s-corbet-ch)'s app grammar and its shared
+[nixk3s](https://github.com/corbet-nix/nixk3s)'s app grammar and its shared
 catalogue-consumer factory, and a [nixidy](https://github.com/arnarg/nixidy) environment renders the
 result. The host side is plain option data plus two backends: a NixOS module that installs packages,
 and a policy module that publishes pacman, AUR and nixpkgs name lists for a host's own reconciler.
